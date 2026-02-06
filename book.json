@@ -1,0 +1,38 @@
+{
+  "title": "MIZAN Core Documentation",
+  "description": "The world's first sukuk-native, agent-first, climate-integrated Islamic banking platform",
+  "author": "ReTerra / Al-Amanah Islamic Bank",
+  "language": "en",
+  "gitbook": "3.2.3",
+  "plugins": [
+    "theme-default",
+    "search",
+    "sharing",
+    "fontsettings",
+    "highlight"
+  ],
+  "pluginsConfig": {
+    "theme-default": {
+      "showLevel": true
+    },
+    "sharing": {
+      "facebook": false,
+      "twitter": true,
+      "linkedin": true,
+      "all": ["twitter", "linkedin"]
+    }
+  },
+  "variables": {
+    "version": "0.1.0",
+    "phase": "Prototype",
+    "targetLaunch": "Q4 2026"
+  },
+  "links": {
+    "sidebar": {
+      "ReTerra": "https://reterra.earth"
+    }
+  },
+  "styles": {
+    "website": "styles/website.css"
+  }
+}
